@@ -18,7 +18,7 @@
 
 ## 2. Пакет
 
-1. Каталог `ocn/<x>/ocn_<x>.ocmod` (будущий репозиторий `ruOpenCart/ocn-<x>`). Историю каталога позже перенести через `git subtree split`, репозиторий подключить подмодулем `ocn/<x>`. Создание репозитория и выпуск — по отдельному поручению владельца.
+1. Каталог `ocn/<x>/ocn_<x>.ocmod` в репозитории `ruOpenCart/ocn-<x>`, подключённом подмодулем `ocn/<x>` (в имени репозитория `_` заменяется на `-`). Новый пакет начинается в своём репозитории: `git init` в `ocn/<x>`, затем `git submodule add -b main https://github.com/ruOpenCart/ocn-<x>.git ocn/<x>` и `git submodule absorbgitdirs ocn/<x>` в корне форка. Создание репозитория на GitHub, отправка и выпуск — по отдельному поручению владельца.
 2. Пространство имён `Opencart\{Admin,Catalog}\{Controller,Model}\Extension\Ocn<X>\...`, маршруты `extension/ocn_<x>/...`, модели `model_extension_ocn_<x>_...`, код экземпляров `ocn_<x>.<x>`. В исходниках модуля они обычно уже такие: это сборщик темы менял их на `ocn_theme_ai_simple`.
 3. `install.json`: `code` — `ocn_<x>`, `version` — `1.0.0-beta.1`, блок `compatibility` (минимум и проверенные версии по собственным зависимостям модуля), `ocn.release` и `ocn.menu`. Формат — в [README kit](README.md#как-подключить-к-пакету).
 4. Встройте kit: `php ocn/kit/embed.php ocn/<x>/ocn_<x>.ocmod`.
