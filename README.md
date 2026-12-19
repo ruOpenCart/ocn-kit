@@ -2,7 +2,7 @@
 
 Общий код пакетов OCN для OpenCart 4.1. Не отдельное расширение и не зависимость: копия kit встраивается в каждый пакет под его пространством имён и маршрутами `extension/<код>/...`. Один ZIP — одно работающее расширение, порядок установки пакетов не важен, удаление одного не ломает другие.
 
-Будущий репозиторий: `ruOpenCart/ocn-kit`. Версия kit — в [kit.json](kit.json), по SemVer, независимо от пакетов. Первый пакет на kit — [слайдер](../slider/README.md). Выделение модулей из темы по его образцу описано в [EXTRACTING.md](EXTRACTING.md).
+Репозиторий: [ruOpenCart/ocn-kit](https://github.com/ruOpenCart/ocn-kit). Версия kit — в [kit.json](kit.json), по SemVer, независимо от пакетов. Первый пакет на kit — [слайдер](https://github.com/ruOpenCart/ocn-slider). Выделение модулей из темы по его образцу описано в [EXTRACTING.md](EXTRACTING.md).
 
 ## Что внутри
 
