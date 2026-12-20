@@ -30,6 +30,8 @@ for ($i = 0; $i < count($order) - 1; $i++) {
 }
 
 same(0, Version::compare('1.0.0+build.1', '1.0.0+build.2'), 'build metadata ignored');
+same(-1, Version::compare('1.0.0-beta.9223372036854775808', '1.0.0-beta.9223372036854775809'), 'large prerelease identifiers');
+same(1, Version::compare('10000000000000000000.0.0', '9999999999999999999.0.0'), 'large major versions');
 same(false, Version::valid('4.1.6.0'), 'four components are not SemVer');
 same(false, Version::valid('01.0.0'), 'leading zero');
 same(true, Version::valid('1.0.0-beta.1'), 'beta');
